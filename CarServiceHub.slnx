@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CarServiceHub.Api/CarServiceHub.Api.csproj" />
+    <Project Path="src/CarServiceHub.App/CarServiceHub.App.csproj" />
+    <Project Path="src/CarServiceHub.Data/CarServiceHub.Data.csproj" />
+    <Project Path="src/CarServiceHub.Domain/CarServiceHub.Domain.csproj" />
+    <Project Path="src/CarServiceHub.Services/CarServiceHub.Services.csproj" />
+  </Folder>
+</Solution>
